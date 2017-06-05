@@ -21,7 +21,7 @@ This function makes few checks before logging to ensure data will be recorded, a
 *  String __textToAppend__: The new line that will be append at the bottom of the file. e.x. "5/6/2017,09:17,41.390205,2.154007"
 #### Returns ####
 * 0: if everything was Ok
-* 1: if there was some Error
+* 1: if there was some Error (maybe disk full)
 
 
 
