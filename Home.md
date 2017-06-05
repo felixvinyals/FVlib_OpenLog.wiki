@@ -12,11 +12,14 @@ Just giving a name of the file to record, it looks up for the last session, and 
 ### Function byte appendToLastLoggingSession(String __loggingFileName__, String __textToAppend__) ###
 #### Parameters ####
 * String __loggingFileName__: The logging file name prefix. e.g. if you want to have logging session files with the prefix "GPS" + # + ".txt" you will need to pass "GPS". The suffix ".txt is not editable. 
-*    GPS1.txt
-*    GPS2.txt
-*    GPS3.txt
-*    so on...
+    * GPS1.txt
+    * GPS2.txt
+    * GPS3.txt
+    * so on...
 *  String __textToAppend__: The new line that will be append at the bottom of the file. e.x. "5/6/2017,09:17,41.390205,2.154007"
+#### Returns ####
+* 0: if everything was Ok
+* 1: if there was some Error
 
 
 
