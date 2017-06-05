@@ -19,10 +19,13 @@ The maximum amount of current consumption of the module is 6mA (while actively w
 
 
 ## Functions and constructor description ##
-### Constructor openLog(HardwareSerial &_port, byte _openLogVCCpin) ###
+### Constructor openLog(HardwareSerial &_port, byte _openLogVCCpin, boolean _verboseMode) ###
 #### Parameters ####
 * HardwareSerial **&_port**: The name of your serial, e.g. "Serial", "Serial1", etc.
 * byte **_openLogVCCpin**: You can connect the OpenLog to some digital pin of the Arduino. So the library can restart the module if it does not respond. 
+* boolean _verboseMode:
+    * True: verbose enabled, useful for debugging the library
+    * False: verbose disabled
 
 ### Function byte appendToLastLoggingSession(String __loggingFileName__, String __textToAppend__, unsigned int __MBfileSizeLimit__) ###
 #### Description ####
