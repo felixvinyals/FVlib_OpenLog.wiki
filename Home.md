@@ -31,7 +31,7 @@ The maximum amount of current consumption of the module is 6mA (while actively w
 #### Description ####
 This function makes few checks before logging to ensure data will be recorded, and this takes up time. So it is not meant for use in continuous and fast logging.
 #### Parameters ####
-* String __loggingFileName__: The logging file name prefix. e.g. if you want to have logging session files with the prefix "GPS" + # + ".txt" you will need to pass "GPS". The suffix ".txt is not editable. 
+* String __loggingFileName__: The logging file name prefix. e.g. if you want to have logging session files with the prefix "GPS" + # + ".txt" you will need to pass "GPS". The suffix ".txt is not editable. Sessions go from 1 to 9.
     * GPS1.txt
     * GPS2.txt
     * GPS3.txt
