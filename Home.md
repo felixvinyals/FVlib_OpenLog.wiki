@@ -13,7 +13,7 @@ Check Sparkfun OpenLog Wiki for more details. [OpenLog Wiki](https://github.com/
 
 ## Hardware Configuration ##
 The maximum amount of current consumption of the module is 6mA, due this low consumption we'll power the VCC pin with the arduino. This will allow the library restart (power down and up) the module if it stops responding. Check the wiring e.g.:
-![](https://ibb.co/k7yFHa)
+![](https://preview.ibb.co/mXrrqv/fvlib_Open_Log.jpg)
 
 
 ## Functions and constructor description ##
