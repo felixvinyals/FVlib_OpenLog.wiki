@@ -15,8 +15,8 @@ Just giving a name of the file to record, it looks up for the last session, and 
 ## Functions and constructor description ##
 ### Constructor openLog(HardwareSerial &_port, byte _openLogVCCpin) ###
 #### Parameters ####
-* HardwareSerial &_port: The name of your serial, e.g. "Serial", "Serial1", etc.
-* _openLogVCCpin: You can connect the OpenLog to some digital pin of the Arduino. So we can restart the module if it does not respond. 
+* HardwareSerial **&_port**: The name of your serial, e.g. "Serial", "Serial1", etc.
+* byte **_openLogVCCpin**: You can connect the OpenLog to some digital pin of the Arduino. So the library can restart the module if it does not respond. 
 ### Function byte appendToLastLoggingSession(String __loggingFileName__, String __textToAppend__, unsigned int __MBfileSizeLimit__) ###
 #### Description ####
 This function makes few checks before logging to ensure data will be recorded, and this takes up time. So it is not meant for use in continuous and fast logging.
