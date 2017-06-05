@@ -23,6 +23,7 @@ The maximum amount of current consumption of the module is 6mA (while actively w
 #### Parameters ####
 * HardwareSerial **&_port**: The name of your serial, e.g. "Serial", "Serial1", etc.
 * byte **_openLogVCCpin**: You can connect the OpenLog to some digital pin of the Arduino. So the library can restart the module if it does not respond. 
+
 ### Function byte appendToLastLoggingSession(String __loggingFileName__, String __textToAppend__, unsigned int __MBfileSizeLimit__) ###
 #### Description ####
 This function makes few checks before logging to ensure data will be recorded, and this takes up time. So it is not meant for use in continuous and fast logging.
@@ -33,10 +34,11 @@ This function makes few checks before logging to ensure data will be recorded, a
     * GPS3.txt
     * so on...
 *  String __textToAppend__: The new line that will be append at the bottom of the file. e.x. "5/6/2017,09:17,41.390205,2.154007"
-* unsigned int __MBfileSizeLimit__: The file size limit of your logging files. You should avoid getting to close to 4GB. e.g. 3500.
+* unsigned int __MBfileSizeLimit__: The file size limit of your logging files. You should avoid getting to closed to 4GB. e.g. 3500.
 #### Returns ####
 * 0: if everything was Ok
-* 1: if there was some Error (maybe disk full)
+* 1: if there was some Error
+* 2: No available space. Delete some logging sessions
 
 
 
