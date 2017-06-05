@@ -8,7 +8,9 @@ Just giving a name of the file to record, it looks up for the last session, and 
 ## SD Configuration ##
 The SD card must contain a "config.txt" file with the following lines:
 > 9600,26,3,2,0,0,0
+
 > baud,escape,esc#,mode,verb,echo,ignoreRX
+
 Check Sparkfun OpenLog Wiki for more details. [OpenLog Wiki](https://github.com/sparkfun/OpenLog/wiki/Command-Set)
 
 ## Hardware Configuration ##
